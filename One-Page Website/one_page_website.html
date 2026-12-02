@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luxury Cars Gallery</title>
+    <link rel="stylesheet" href="css/lightbox.css">
 </head>
 <body>
 
@@ -26,20 +27,26 @@
     <h2>Luxury Car Gallery</h2>
 
     <h3>Porsche 911</h3>
+    <button type="button" class="gallery-image" aria-label="Enlarge Porsche sports car">
     <img src="images/porsche.jpg"
          alt="Porsche sports car"
          width="450">
+</button>
 
 
 <h3>Ferrari</h3>
-<img src="images/ferrari.jpg"
+<button type="button" class="gallery-image" aria-label="Enlarge Red Ferrari sports car">
+    <img src="images/ferrari.jpg"
      alt="Red Ferrari sports car"
      width="450">
+</button>
 
 <h3>Lamborghini</h3>
-<img src="images/lamborghini.jpg"
+<button type="button" class="gallery-image" aria-label="Enlarge Lamborghini luxury sports car">
+    <img src="images/lamborghini.jpg"
      alt="Lamborghini luxury sports car"
      width="450">
+</button>
 </section>
 
 <section id="contact">
@@ -76,6 +83,17 @@
 <footer>
     <p>&copy; 2026 Luxury Cars Gallery. All rights reserved.</p>
 </footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Luxury car image gallery">
+    <div class="lightbox-controls">
+        <button type="button" id="lightbox-prev" aria-label="Previous image">Previous</button>
+        <button type="button" id="lightbox-close" aria-label="Close image gallery">Close</button>
+        <button type="button" id="lightbox-next" aria-label="Next image">Next</button>
+    </div>
+    <img id="lightbox-image" alt="">
+    <p id="lightbox-caption" aria-live="polite"></p>
+</dialog>
+<script src="js/lightbox.js"></script>
 
 </body>
 </html>
