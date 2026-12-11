@@ -13,7 +13,7 @@ I study that program at AOLCC Scarborough in Toronto. Tiby Design Studio is my d
 
 ## Portfolio
 
-`Portfolio-Website/index.html` is the final CSS and Bootstrap course portfolio for Tibor Bari. It is a single page with Home, About, Work, GitHub, and Contact sections, a sticky navigation bar, and a footer. Styling is custom CSS. A short vanilla JavaScript file closes the mobile menu and checks the contact form in the browser.
+`Portfolio-Website/index.html` is the HTML, CSS, Bootstrap and JavaScript course portfolio for Tibor Bari. It is a single page with Home, About, Work, GitHub, and Contact sections, a sticky navigation bar, and a footer. Styling is custom CSS. Vanilla JavaScript handles the mobile menu, live project search, contact form validation, and local note copying.
 
 The contact form does not send email. There is no form service, address, or secret in the repository. After the fields pass, the page shows the note so it can be copied and continued on GitHub.
 
@@ -39,7 +39,7 @@ A two-page semantic HTML site. `index.html` introduces cats, dogs, rabbits, guin
 
 ### Luxury Cars Gallery — `One-Page Website/one_page_website.html`
 
-A single HTML page. The folder name contains a space. In-page links move between the introduction, a gallery, a contact form, and an embedded video. The gallery uses `images/porsche.jpg`, `images/ferrari.jpg`, and `images/lamborghini.jpg`. Styling is left to the browser.
+A single HTML page. The folder name contains a space. In-page links move between the introduction, a gallery, a contact form, and an embedded video. The gallery uses `images/porsche.jpg`, `images/ferrari.jpg`, and `images/lamborghini.jpg`. The upgraded gallery uses `css/lightbox.css` and `js/lightbox.js` for an interactive image lightbox with previous/next controls and keyboard navigation.
 
 ## Preview locally
 
@@ -55,7 +55,7 @@ Opening `Portfolio-Website/index.html` directly in a browser also works, because
 
 ## Live portfolio — GitHub Pages
 
-GitHub Pages is enabled for this repository, publishing from the `main` branch and the repository root (`/`). The final CSS and Bootstrap course portfolio is live at:
+GitHub Pages is enabled for this repository, publishing from the `main` branch and the repository root (`/`). The course portfolio is configured to publish at:
 
 [View the live portfolio](https://tibibari84-coder.github.io/HTML-and-CSS-Projects/Portfolio-Website/)
 
