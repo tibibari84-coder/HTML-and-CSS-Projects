@@ -36,6 +36,35 @@
     });
   }
 
+  // Filter project cards by title or technology without reloading the page.
+  var projectSearch = document.getElementById("project-search");
+  var projectFilter = document.getElementById("project-filter");
+  var projectStatus = document.getElementById("project-filter-status");
+  var projectCards = document.querySelectorAll(".project-grid .project-card");
+
+  if (projectSearch && projectFilter && projectStatus && projectCards.length) {
+    projectFilter.hidden = false;
+    function filterProjects() {
+      var query = projectSearch.value.trim().toLowerCase();
+      var count = 0;
+      projectCards.forEach(function (card) {
+        var title = card.querySelector("h3");
+        var tags = card.querySelector(".tags");
+        var text = ((title ? title.textContent : "") + " " +
+          (tags ? tags.textContent : "")).toLowerCase();
+        var matches = !query || text.indexOf(query) !== -1;
+        card.hidden = !matches;
+        if (matches) {
+          count += 1;
+        }
+      });
+      projectStatus.textContent = count + " of " + projectCards.length +
+        " projects shown." + (count === 0 ? " Try another search." : "");
+    }
+    projectSearch.addEventListener("input", filterProjects);
+    filterProjects();
+  }
+
   var form = document.getElementById("contact-form");
   if (!form) {
     return;
